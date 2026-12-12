@@ -130,11 +130,11 @@ Combining score plots, loading plots, and diagnostic results to understand globa
 
 The developed PCA model explains **58.5% of the total variance** using two principal components.
 
-| Component | Explained Variance |
-|---|---:|
-| PC1 | 41.3% |
-| PC2 | 17.2% |
-| **Cumulative** | **58.5%** |
+| Component      | Explained Variance |
+| -------------- | -----------------: |
+| PC1            |              41.3% |
+| PC2            |              17.2% |
+| **Cumulative** |          **58.5%** |
 
 ### 2. Score Plot – Global Sports Profiles
 
@@ -142,27 +142,25 @@ The score plot illustrates the distribution of 73 countries according to their f
 
 Countries located close to each other have similar sports profiles within the analyzed dataset.
 
-<p align="center">
-
-</p>
+\<p align="center">   \<img src="Scores.png" width="90%" alt="PCA Score Plot - Global Sports Profiles"> \</p>
 
 ### 3. Loading Plot – Sports Contributions
 
 The loading plot illustrates the contribution and direction of the 16 sports variables within the PCA model.
 
-Key observations:
+**Key observations:**
 
 - Swimming, Tennis, Diving, and Table Tennis have strong positive loadings on PC1.
 - Cricket, Squash, Rugby, and Golf contribute positively to PC2.
 - Volleyball, Soccer, Basketball, and Handball contribute negatively to PC2.
 
-<p align="center">
-
-</p>
+\<p align="center">
+&#x20; \<img src="Loadings.png" width="90%" alt="PCA Loading Plot">
+\</p>
 
 ### 4. Hotelling's T² – Outlier Diagnostics
 
-Hotelling's T² was used to evaluate the observations and identify potentially unusual country profiles.
+Hotelling's T² was used to evaluate observations and identify potentially unusual country profiles.
 
 Two diagnostic confidence limits were considered:
 
@@ -171,19 +169,23 @@ Two diagnostic confidence limits were considered:
 
 No observation exceeded the 99% critical limit.
 
-<p align="center">
+**Line Plot:**
 
-</p>
+\<p align="center">
+&#x20; \<img src="Hotelling%27s.png" width="90%" alt="Hotelling's T2 Line Plot">
+\</p>
+
+**Column Plot:**
+
+\<p align="center">
+&#x20; \<img src="Hotelling%27s%28Column-Plot%29.png" width="90%" alt="Hotelling's T2 Column Plot">
+\</p>
 
 ### 5. Integrated Analysis
 
 The combined interpretation of PCA scores and loadings reveals regional, cultural, and historical patterns in global sports profiles.
 
-The results indicate that countries exhibit different combinations of sports characteristics rather than being randomly distributed across the PCA space.
-
-<p align="center">
-
-</p>
+The results indicate that countries exhibit different combinations of sports characteristics rather than being randomly distributed across the PCA space.\</summary>\</p>
 
 ## 🔍 Key Findings
 
