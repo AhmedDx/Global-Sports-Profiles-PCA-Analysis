@@ -1,16 +1,32 @@
 # 🌍 Exploratory Multivariate Analysis of Global Sports Profiles
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SIMCA-18.2-6C3483?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Analysis-PCA-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SIMCA-18.2-6C3483?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Method-PCA-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Countries-73-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Sports-16-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Project-Research-informational?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" />
 </p>
 
 <p align="center">
-  **Discovering Global Sports Patterns Through Multivariate Data Analysis**
+  <b>Discovering Global Sports Patterns Through Multivariate Data Analysis</b>
 </p>
+
+---
+
+## 📑 Table of Contents
+
+- [📌 Overview](#-overview)
+- [🎯 Project Objectives](#-project-objectives)
+- [🛠️ Software & Technologies](#️-software--technologies)
+- [📊 Dataset Description](#-dataset-description)
+- [⚙️ Methodology](#️-methodology)
+- [📈 Results & Visualizations](#-results--visualizations)
+- [🔍 Key Findings](#-key-findings)
+- [📂 Repository Contents](#-repository-contents)
+- [🏁 Conclusion](#-conclusion)
+- [👨‍💻 Author](#-author)
+- [📚 References](#-references)
 
 ---
 
@@ -22,14 +38,16 @@ The study investigates how countries differ in their sports characteristics and 
 
 A dataset containing **73 countries and 16 sports variables** was analyzed to identify regional patterns, similarities between countries, relationships among sports, and potential outliers.
 
-The analysis focuses on transforming complex multivariate data into meaningful visual representations that make global sports patterns easier to understand and interpret.
+The analysis transforms complex multivariate data into meaningful visual representations, providing a clearer understanding of global sports patterns.
 
 ## 🎯 Project Objectives
+
+The main objectives of this project are:
 
 - 🔹 Apply Principal Component Analysis (PCA) to global sports data.
 - 🔹 Reduce the dimensionality of 16 sports variables.
 - 🔹 Identify similarities and differences between countries.
-- 🔹 Explore regional patterns in sports profiles.
+- 🔹 Explore geographical patterns in national sports profiles.
 - 🔹 Investigate relationships between different sports.
 - 🔹 Evaluate model quality using explained variance.
 - 🔹 Detect potential outliers using Hotelling's T² diagnostics.
@@ -37,17 +55,19 @@ The analysis focuses on transforming complex multivariate data into meaningful v
 
 ## 🛠️ Software & Technologies
 
-| Tool | Purpose |
+| Tool / Technique | Purpose |
 |---|---|
 | SIMCA 18.2 | Multivariate data analysis |
-| PCA | Dimensionality reduction |
+| PCA-X | Principal Component Analysis |
 | Score Plot | Country grouping and pattern identification |
 | Loading Plot | Sports variable interpretation |
 | Hotelling's T² | Outlier diagnostics |
 
 ## 📊 Dataset Description
 
-The dataset consists of:
+The dataset consists of 73 observations representing countries, described by 16 sports variables.
+
+### Dataset Summary
 
 | Parameter | Description |
 |---|---|
@@ -55,12 +75,12 @@ The dataset consists of:
 | Variables | 16 Sports |
 | Classification | 6 World Regions |
 | Software | SIMCA 18.2 |
-| Analysis Method | PCA-X |
-| Principal Components | PC1 and PC2 |
+| Model Type | PCA-X |
+| Components Displayed | PC1 and PC2 |
 
 ### 🏅 Sports Variables
 
-The analysis includes 16 sports:
+The analysis includes the following 16 sports:
 
 1. Athletics
 2. Baseball
@@ -90,39 +110,39 @@ Countries are classified into six geographical regions:
 - 🌎 South America
 - 🌊 Oceania
 
-Regional classification is used to color and interpret the visualizations rather than to fit separate PCA models.
+Regional classification is used to color and interpret the visualizations. It is not used to fit separate PCA models.
 
 ## ⚙️ Methodology
 
-The project follows a structured multivariate analysis workflow:
+The project follows a structured multivariate analysis workflow.
 
-**1. Data Preparation**
+### 1️⃣ Data Preparation
 
-Importing the dataset into SIMCA and defining the sports variables as X-variables.
+The dataset was imported into SIMCA 18.2, with the 16 sports variables defined as X-variables and the 73 countries as observations.
 
-**2. PCA Model Development**
+### 2️⃣ PCA Model Development
 
-Creating a PCA-X model containing all 73 countries and 16 sports variables.
+A single PCA-X model containing all observations was developed to investigate the overall variation within the dataset.
 
-**3. Model Evaluation**
+### 3️⃣ Model Evaluation
 
-Examining the explained variance of the first two principal components.
+The first two principal components were examined to evaluate the amount of variance explained by the model.
 
-**4. Score Plot Analysis**
+### 4️⃣ Score Plot Analysis
 
-Investigating similarities and differences between countries based on their PCA scores.
+The Score Plot was used to investigate similarities and differences between countries based on their PCA scores.
 
-**5. Loading Plot Analysis**
+### 5️⃣ Loading Plot Analysis
 
-Identifying the sports contributing to the variation represented by each principal component.
+The Loading Plot was used to identify the sports contributing to the variation represented by each principal component.
 
-**6. Outlier Detection**
+### 6️⃣ Outlier Detection
 
-Using Hotelling's T² diagnostics to examine unusual observations and assess their distance from the model center.
+Hotelling's T² diagnostics were used to evaluate unusual observations and examine their distance from the model center.
 
-**7. Integrated Interpretation**
+### 7️⃣ Integrated Interpretation
 
-Combining score plots, loading plots, and diagnostic results to understand global sports patterns.
+The results from the Score Plot, Loading Plot, and Hotelling's T² diagnostics were combined to develop an overall interpretation of global sports profiles.
 
 ## 📈 Results & Visualizations
 
@@ -130,23 +150,23 @@ Combining score plots, loading plots, and diagnostic results to understand globa
 
 The developed PCA model explains **58.5% of the total variance** using two principal components.
 
-| Component      | Explained Variance |
-| -------------- | -----------------: |
-| PC1            |              41.3% |
-| PC2            |              17.2% |
-| **Cumulative** |          **58.5%** |
+| Component | Explained Variance |
+|---|---:|
+| PC1 | 41.3% |
+| PC2 | 17.2% |
+| **Cumulative** | **58.5%** |
 
 ### 2. Score Plot – Global Sports Profiles
 
-The score plot illustrates the distribution of 73 countries according to their first two principal component scores.
+The Score Plot illustrates the distribution of 73 countries according to their first two principal component scores.
 
 Countries located close to each other have similar sports profiles within the analyzed dataset.
 
-\<p align="center">   \<img src="Scores.png" width="90%" alt="PCA Score Plot - Global Sports Profiles"> \</p>
+![PCA Score Plot](./Scores.png)
 
 ### 3. Loading Plot – Sports Contributions
 
-The loading plot illustrates the contribution and direction of the 16 sports variables within the PCA model.
+The Loading Plot illustrates the contribution and direction of the 16 sports variables within the PCA model.
 
 **Key observations:**
 
@@ -154,9 +174,7 @@ The loading plot illustrates the contribution and direction of the 16 sports var
 - Cricket, Squash, Rugby, and Golf contribute positively to PC2.
 - Volleyball, Soccer, Basketball, and Handball contribute negatively to PC2.
 
-\<p align="center">
-&#x20; \<img src="Loadings.png" width="90%" alt="PCA Loading Plot">
-\</p>
+![PCA Loading Plot](./Loadings.png)
 
 ### 4. Hotelling's T² – Outlier Diagnostics
 
@@ -164,28 +182,24 @@ Hotelling's T² was used to evaluate observations and identify potentially unusu
 
 Two diagnostic confidence limits were considered:
 
-- 95% Confidence Limit.
-- 99% Confidence Limit.
+- 🟠 95% Confidence Limit.
+- 🔴 99% Confidence Limit.
 
 No observation exceeded the 99% critical limit.
 
 **Line Plot:**
 
-\<p align="center">
-&#x20; \<img src="Hotelling%27s.png" width="90%" alt="Hotelling's T2 Line Plot">
-\</p>
+![Hotelling's T2 Line Plot](./Hotellings-Line.png)
 
 **Column Plot:**
 
-\<p align="center">
-&#x20; \<img src="Hotelling%27s%28Column-Plot%29.png" width="90%" alt="Hotelling's T2 Column Plot">
-\</p>
+![Hotelling's T2 Column Plot](./Hotellings-Column.png)
 
 ### 5. Integrated Analysis
 
 The combined interpretation of PCA scores and loadings reveals regional, cultural, and historical patterns in global sports profiles.
 
-The results indicate that countries exhibit different combinations of sports characteristics rather than being randomly distributed across the PCA space.\</summary>\</p>
+The results indicate that countries exhibit different combinations of sports characteristics rather than being randomly distributed across the PCA space.
 
 ## 🔍 Key Findings
 
@@ -199,34 +213,26 @@ The results indicate that countries exhibit different combinations of sports cha
 | Total Explained Variance | 58.5% |
 | Strong Outliers | None above the 99% limit |
 
-### Main Insights
+### 📌 Main Insights
 
 - 🌍 Countries demonstrate recognizable regional patterns in their sports profiles.
 - 📊 PC1 represents a general variation across most sports.
 - 🏏 PC2 highlights differences between groups of sports with contrasting loadings.
-- 📈 PCA provides a useful visual representation of complex sports data.
+- 🏊 Swimming, Tennis, Diving, and Table Tennis have the strongest positive contributions to PC1.
 - 🔎 Hotelling's T² diagnostics indicate no strong outliers according to the 99% threshold.
+- 📈 PCA provides a useful visual representation of complex sports data.
 
-## 📂 Project Structure
+## 📂 Repository Contents
 
-```text
-Global-Sports-Profiles-PCA-Analysis/
-│
-├── README.md
-│
-├── Dataset/
-│
-├── SIMCA_Project/
-│
-├── Results/
-│   ├── Score_Plot/
-│   ├── Loading_Plot/
-│   └── Hotellings_T2/
-│
-├── Figures/
-│
-└── Documentation/
-```
+| File | Description |
+|---|---|
+| `README.md` | Project documentation |
+| `SCADA-P2.pdf` | Complete project report |
+| `SCADA_Sports.usp` | SIMCA project file |
+| `Scores.png` | PCA Score Plot |
+| `Loadings.png` | PCA Loading Plot |
+| `Hotellings-Line.png` | Hotelling's T² Line Plot |
+| `Hotellings-Column.png` | Hotelling's T² Column Plot |
 
 ## 🏁 Conclusion
 
@@ -236,32 +242,40 @@ Using SIMCA 18.2, the analysis successfully reduced 16 sports variables into two
 
 The combination of Score Plots, Loading Plots, and Hotelling's T² diagnostics provides an integrated understanding of global sports profiles and their underlying patterns.
 
+The findings highlight the importance of multivariate data analysis in transforming complex datasets into interpretable information.
+
 ---
 
 ## 👨‍💻 Author
 
 **Ahmed Mohamed Ahmed**
 
-Mechatronics Engineering Department
+🎓 Mechatronics Engineering Department
 
-Egyptian Academy for Engineering & Advanced Technology
+🏛️ Egyptian Academy for Engineering & Advanced Technology
 
-**Course:** SCADA and Automation Systems – MEC 483
+📚 Course: SCADA and Automation Systems – MEC 483
+
+**Project Supervisor:**
+- Dr. Mahmoud Abuhattab
+- ENG. Abdulrahman Goda
 
 ## 📚 References
 
-- Jolliffe, I. T. (2002). *Principal Component Analysis*, 2nd Edition. Springer.
-- Abdi, H., & Williams, L. J. (2010). Principal component analysis. *WIREs Computational Statistics*.
-- Bro, R., & Smilde, A. K. (2014). Principal component analysis. *Analytical Methods*.
-- Eriksson, L. et al. (2013). *Multi- and Megavariate Data Analysis*.
-- Sartorius. (2026). *SIMCA Multivariate Data Analysis Software, Version 18.2*.
+1. Jolliffe, I. T. (2002). *Principal Component Analysis*, 2nd Edition. Springer.
+2. Abdi, H., & Williams, L. J. (2010). Principal component analysis. *WIREs Computational Statistics*.
+3. Bro, R., & Smilde, A. K. (2014). Principal component analysis. *Analytical Methods*.
+4. Pearson, K. (1901). On lines and planes of closest fit to systems of points in space.
+5. Hotelling, H. (1933). Analysis of a complex of statistical variables into principal components.
+6. Eriksson, L. et al. (2013). *Multi- and Megavariate Data Analysis*.
+7. Sartorius (2026). *SIMCA Multivariate Data Analysis Software, Version 18.2*.
 
 ---
 
 <p align="center">
-  **📊 Data • 🔬 Analysis • 🌍 Discovery**
+  <b>📊 DATA ANALYSIS • 🔬 MULTIVARIATE MODELING • 🌍 DISCOVERY</b>
 </p>
 
 <p align="center">
-  *Exploring the hidden patterns behind global sports profiles.*
+  <i>Exploring the hidden patterns behind global sports profiles.</i>
 </p>
